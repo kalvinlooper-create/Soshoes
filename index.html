@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Ma Boutique</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🛍️ Ma Boutique</h1>
+  <p>Vente d’articles en ligne</p>
+</header>
+
+<main class="products">
+  <div class="card">
+    <h2>T-shirt</h2>
+    <p>Prix : 15 €</p>
+    <button onclick="addToCart('T-shirt', 15)">Ajouter au panier</button>
+  </div>
+
+  <div class="card">
+    <h2>Casquette</h2>
+    <p>Prix : 10 €</p>
+    <button onclick="addToCart('Casquette', 10)">Ajouter au panier</button>
+  </div>
+</main>
+
+<section class="cart">
+  <h2>🛒 Panier</h2>
+  <ul id="cart"></ul>
+  <p>Total : <span id="total">0</span> €</p>
+  <button onclick="order()">Commander</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

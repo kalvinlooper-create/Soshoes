@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, #f6f9fc, #e9eef5);
+  margin: 0;
+  color: #333;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+header p {
+  opacity: 0.9;
+}
+
+/* Produits */
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin: 40px 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  width: 230px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+/* Boutons */
+button {
+  padding: 12px 18px;
+  border: none;
+  background: linear-gradient(135deg, #43cea2, #185a9d);
+  color: white;
+  cursor: pointer;
+  border-radius: 25px;
+  font-size: 1em;
+  transition: opacity 0.3s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* Panier */
+.cart {
+  background: white;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 500px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.cart h2 {
+  margin-top: 0;
+}
